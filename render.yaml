@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: lily-bouquet-viewer
+    runtime: static
+    buildCommand: pip install -r requirements.txt && python render.py
+    staticPublishPath: ./public
